@@ -1,29 +1,41 @@
-import random
-import RpgEnemy
-import time
 from RPGCharacter import RpgCharacter
+from RpgEnemy import RpgEnemy
+import time
+import random
 
-con_play = ''
-game_player = RpgCharacter()
-player_role = input(f"What role would you like to play (knight, mage, monk, paladin): ")
+"""
+ 5 sec timer before an encounter
+while player health is above != to 0 or enemy continue to play
+    while enemy health is greater 0 && player health is 0>
+    if player spd is higher than enemy player attacks first
+    select the list of attacks that you want to do
+    subtract the hp the attack dealt
+    current health
+    if imaginary dice throw is 1 then attack hits if its 0 attack is missed/dodged
+    else enemy attacks first
+    randomize the enemy's attack with a dice throw
+    if imaginary dice throw is 1 then attack hits if its 0 attack is missed/dodged
 
-if player_role in game_player.select_role(player_role):
-    print({game_player.select_role(player_role)})
-    print(f'Welcome {player_role} to the world of RPGENIA where your luck of the draw decides your enemy....')
-else:
-    print("Please enter a valid role :)")
-
-con_play = input(f"Do you want to play (Y,N)?{con_play}")
-time.sleep(3)
-print(con_play)
-while con_play == 'Y':
-
-    print("EEEEEEEEEEEEEEK 😱💀")
-    game_enemy= RpgEnemy.RpgEnemy()
-    dice_throw = random.randint(1, 4)
-    print(game_enemy.random_encounter(dice_throw))
-    while game_player.player_stats_dict.hp > 0:
-
-
-
-    input(f"Do you want to play again (Y,N)?{con_play}")
+# 
+# 
+#     """
+# my_hero = RpgCharacter ('monk')
+# the_enemy = RpgEnemy ()
+# print(my_hero.hp)
+#
+# while my_hero.hp > 0:
+#     if my_hero.spd > the_enemy:
+#          print("Player's Turn - Lets Get It On")
+#          time.sleep(2)
+#          print(f"Select a move {player_moves}")
+#          player_attack = input()
+#          random_guard = random.randint(0,1)
+#          if random_guard == 0:
+#              print("attack evaded")
+#          else:
+#              continue
+#          time.sleep(1)
+#          self.enemy_health -= player_attack
+#
+#                 else:
+#                     continue

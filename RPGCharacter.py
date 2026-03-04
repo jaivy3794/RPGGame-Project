@@ -1,37 +1,59 @@
+import time
+import random
+
 class RpgCharacter:
-    player_stats_dict = {'knight': (200, 15, 50), 'mage': (200, 40, 50), 'monk': (200, 40, 50),
-                              'paladin': (200, 15, 50)}
-    player_moves_dict = {'knight': ('slash', 'tackle', 'rush'), 'mage': ('fire', 'ice', 'doom'),
-                              'monk': ('fist', 'punch', 'ha-cha'), 'paladin': ('light', 'slash', 'holy')}
-    def __init__(self, user_role):
-        if user_role in self.player_stats_dict:
-            self.player_role = user_role #ng player, hp, atk, spd, attacks are variables
-            print(f"You have selected the {self.player_role} class.")
-        else:
-            self.player_role = "this role does not exist"
-            print(self.player_role)
-        #     self.player_role = player_role
-        # # self.player_role = player_role
-        # self.hp, self.atk, self.spd = self.player_stats_dict[self.player_role]
+    player_role = {
+        'knight': (200, 15, 50),
+        'mage': (200, 40, 50),
+        'monk': (200, 40, 50),
+        'paladin': (200, 15, 50)
+    }
 
-    #def select_role (self, player):
-            # if player in self.player_stats_dict:
-            #     hp, atk, spd = self.player_stats_dict[player]
-            #     attacks = self.player_moves_dict[player]
-            #     # Assuming player, hp, atk, spd, attacks are variables
-            #     return f"You have selected the {player} class. Your current stats are (HP: {hp}, ATK: {atk}, SPD: {spd}) Current attacks are {attacks}"
+    ls_character_moves = {
+        'knight': ('slash', 'tackle', 'rush'),
+        'mage' : ('fire', 'ice', 'doom'),
+        'monk' : ('fist', 'punch', 'ha-cha'),
+        'paladin' : ('light', 'slash', 'holy')
+    }
 
-            # else:
-            #     return 'This role does not exist :/'
-    # def get_role(self):
-    #     if self.player_role in self.player_stats_dict:
-    #         hp, atk, spd = self.player_stats_dict[self.player_role]
-    #         attacks = self.player_moves_dict[self.player_role]
-    #         # Assuming player, hp, atk, spd, attacks are variables
-    #         return f"You have selected the {self.player_role} class. Your current stats are (HP: {hp}, ATK: {atk}, SPD: {spd}) Current attacks are {attacks}"
-    #     return  "this role does not exist"
+    character_moves_multiplier = {
+        'slash': 1.1,
+        'tackle': 1.1,
+        'rush': 1.1,
+        'fire': 1.5,
+        'ice':1.5,
+        'doom': 2.0,
+        'fist': 1.3,
+        'punch': 1.4,
+        'ha-cha': 1.7,
+        'light': 1.3,
+        'holy': 2.5,
+    }
 
-character = RpgCharacter('clown')
-print(character.player_role)
-# print (character.player_role)
+    def __init__(self, roles):
+        self.name = self.player_role[roles]
+        self.playable_moves = self.ls_character_moves[roles]
+        self.hp, self.atk, self.spd = self.player_role[roles]
+
+
+    def character_intro (self, roles):
+        print (f'Welcome welcome player of destiny, you have selected the {roles} role. Let me cook up your abilities one moment...')
+        time.sleep(2)
+        print(f'Awesome {roles} your abilities are:', {self.playable_moves})
+
+    def character_turn(self):
+        character_base_atk = self.atk
+        character_moves = self.playable_moves
+        random_character_move = random.choice(character_moves)
+        character_atk_multiplier = self.character_moves_multiplier[random_character_move]
+        character_total_dmg = character_base_atk * character_atk_multiplier
+        print(random_character_move)
+        print(character_total_dmg)
+        return character_total_dmg
+
+# my_hero = RpgCharacter ('monk')
+# my_hero.character_intro('monk')
+# my_hero.character_turn()
+#
+# # my_hero.character_abilities()
 

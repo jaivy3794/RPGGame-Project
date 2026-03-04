@@ -1,17 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="2f9e3ac0-cfb9-49d8-8dc1-2d0dbccd5f75" name="Changes" comment="Cleared main.py &#10;Initialized new player_charac.py file">
-      <change afterPath="$PROJECT_DIR$/.idea/RPGGame.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BattleSystem.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/RPGCharacter.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/RpgEnemy.py" afterDir="false" />
+    <list default="true" id="2f9e3ac0-cfb9-49d8-8dc1-2d0dbccd5f75" name="Changes" comment="Updated RPGCharacter">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/BattleSystem.py" beforeDir="false" afterPath="$PROJECT_DIR$/BattleSystem.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RPGCharacter.py" beforeDir="false" afterPath="$PROJECT_DIR$/RPGCharacter.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RpgEnemy.py" beforeDir="false" afterPath="$PROJECT_DIR$/RpgEnemy.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/player_charac.py" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -63,6 +58,7 @@
     "Python.RPGCharacter.executor": "Run",
     "Python.RPG_Charac.executor": "Run",
     "Python.RPG_Character (1).executor": "Run",
+    "Python.RpgEnemy (1).executor": "Run",
     "Python.RpgEnemy.executor": "Run",
     "Python.Rpg_Enemy.executor": "Run",
     "Python.main.executor": "Run",
@@ -77,7 +73,7 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="Python.RPGCharacter (1)">
+  <component name="RunManager" selected="Python.main">
     <configuration name="RPGCharacter (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="RPGGame" />
       <option name="ENV_FILES" value="" />
@@ -150,6 +146,30 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="RpgEnemy (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="RPGGame" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/RpgEnemy.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="RpgEnemy" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="RPGGame" />
       <option name="ENV_FILES" value="" />
@@ -198,37 +218,13 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="player_charac" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="RPGGame" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/player_charac.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.RPGCharacter (1)" />
         <item itemvalue="Python.main" />
+        <item itemvalue="Python.RpgEnemy (1)" />
+        <item itemvalue="Python.RPGCharacter (1)" />
         <item itemvalue="Python.RPGCharacter" />
         <item itemvalue="Python.RpgEnemy" />
-        <item itemvalue="Python.RPGCharacter" />
       </list>
     </recent_temporary>
   </component>
@@ -251,7 +247,8 @@
       <workItem from="1771553064686" duration="5470000" />
       <workItem from="1771808785124" duration="7156000" />
       <workItem from="1771886223079" duration="5249000" />
-      <workItem from="1772238873094" duration="9479000" />
+      <workItem from="1772238873094" duration="10720000" />
+      <workItem from="1772587383480" duration="15505000" />
     </task>
     <task id="LOCAL-00001" summary="Git init">
       <option name="closed" value="true" />
@@ -269,7 +266,15 @@
       <option name="project" value="LOCAL" />
       <updated>1771553571934</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Updated RPGCharacter">
+      <option name="closed" value="true" />
+      <created>1772249554364</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1772249554364</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -289,16 +294,18 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Git init" />
     <MESSAGE value="Cleared main.py &#10;Initialized new player_charac.py file" />
-    <option name="LAST_COMMIT_MESSAGE" value="Cleared main.py &#10;Initialized new player_charac.py file" />
+    <MESSAGE value="Updated RPGCharacter" />
+    <option name="LAST_COMMIT_MESSAGE" value="Updated RPGCharacter" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/RPGGame$RPG_Charac.coverage" NAME="RPG_Charac Coverage Results" MODIFIED="1771813197407" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/RPGGame$RpgEnemy__1_.coverage" NAME="RpgEnemy (1) Coverage Results" MODIFIED="1772602911442" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/RPGGame$RPGCharacter.coverage" NAME="RPGCharacter Coverage Results" MODIFIED="1772245189402" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/RPGGame$RPG_Character__1_.coverage" NAME="RPG_Character (1) Coverage Results" MODIFIED="1771814283808" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/RPGGame$Rpg_Enemy.coverage" NAME="Rpg_Enemy Coverage Results" MODIFIED="1771815035320" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/RPGGame$main.coverage" NAME="main Coverage Results" MODIFIED="1772245482950" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/RPGGame$main.coverage" NAME="main Coverage Results" MODIFIED="1772603139880" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/RPGGame$player_charac.coverage" NAME="player_charac Coverage Results" MODIFIED="1771810519699" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/RPGGame$RpgEnemy.coverage" NAME="RpgEnemy Coverage Results" MODIFIED="1771894713410" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/RPGGame$RPGCharacter__1_.coverage" NAME="RPGCharacter (1) Coverage Results" MODIFIED="1772248506726" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/RPGGame$RPGCharacter__1_.coverage" NAME="RPGCharacter (1) Coverage Results" MODIFIED="1772602318973" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
