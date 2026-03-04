@@ -29,12 +29,12 @@ class RpgEnemy:
         }
 
         def __init__(self):
+            self.enemy_hp = None
+            self.enemy_atk = None
+            self.enemy_spd = None
             self.random_enemy = None
-            self.enemy_hp, self.enemy_atk, self.enemy_spd = None, None, None
-
         def random_enemy_encounter(self):
-            real_enemy_stats =  self.enemy_stats
-            self.random_enemy = random.choice(list(real_enemy_stats))
+            self.random_enemy = random.choice(list(self.enemy_stats))
             stats = self.enemy_stats[self.random_enemy]
             self.enemy_hp, self.enemy_atk, self.enemy_spd = stats
             if self.random_enemy == 'Demon':
@@ -45,16 +45,18 @@ class RpgEnemy:
                 return self.random_enemy
 
         def enemy_turn(self):
-            enemy_base_atk = self.enemy_stats [self.random_enemy][1]
+            enemy_base_atk = self.enemy_atk
             enemy_moves = self.ls_enemy_moves[self.random_enemy]
             random_enemy_move = random.choice(enemy_moves)
             enemy_atk_multiplier = self.enemy_moves_multiplier[random_enemy_move]
             enemy_total_dmg = enemy_atk_multiplier * enemy_base_atk
-            print (random_enemy_move)
-            print (self.enemy_hp)
+            print (f'enemy used {random_enemy_move}')
+            # print (f'{self.enemy_hp})
             return enemy_total_dmg
 
-
+#
 # the_enemy = RpgEnemy ()
 # print (the_enemy.random_enemy_encounter())
 # print (the_enemy.enemy_turn())
+# print (the_enemy.enemy_spd)
+
