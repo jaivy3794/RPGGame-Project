@@ -41,7 +41,7 @@ class RpgEnemy:
                 print (f'EEEEEEEEEEEK 😱😱😱💀 you have encountered a {self.random_enemy} best of luck be careful of its doom attack')
                 return self.random_enemy
             else:
-                print (f'You have encountered {self.random_enemy}')
+                print (f'OOO! a {self.random_enemy} has appeared')
                 return self.random_enemy
 
         def enemy_turn(self):
@@ -50,7 +50,6 @@ class RpgEnemy:
             random_enemy_move = random.choice(enemy_moves)
             enemy_atk_multiplier = self.enemy_moves_multiplier[random_enemy_move]
             enemy_total_dmg = enemy_atk_multiplier * enemy_base_atk
-            print (f'enemy used {random_enemy_move}')
             # print (f'{self.enemy_hp})
             return enemy_total_dmg
 

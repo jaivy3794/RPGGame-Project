@@ -45,6 +45,8 @@ class RpgCharacter:
         character_base_atk = self.atk
         character_moves = self.playable_moves
         player_atk_choice = input (f'Choose your attack: {character_moves}')
+        while player_atk_choice not in character_moves:
+            player_atk_choice = input (f'Try again that attack does not exist. Choose your attack: {character_moves}')
         character_atk_multiplier = self.character_moves_multiplier[player_atk_choice]
         character_total_dmg = character_base_atk * character_atk_multiplier
         # print(player_atk_choice)
@@ -54,5 +56,5 @@ class RpgCharacter:
 # my_hero = RpgCharacter ('monk')
 # my_hero.character_intro('monk')
 # my_hero.character_turn()
-# my_hero.character_abilities()
+# # my_hero.character_abilities()
 
